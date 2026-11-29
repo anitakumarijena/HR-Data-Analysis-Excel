@@ -1,108 +1,95 @@
-# Excel Data Analysis Portfolio
+# HR Data Analysis Using Excel
 
-## 📌 About This Project
+## Project Overview
+This repository showcases my practical learning and application of Microsoft Excel for data analysis using HR datasets. It covers data cleaning, data transformation, Excel formulas, Pivot Tables, data visualization, and dashboard creation.
 
-This repository showcases my hands-on learning and practical application of Microsoft Excel for data analysis.
+The main objective is to demonstrate how Excel can be used to transform raw HR data into meaningful insights that support data-driven decision-making.
 
-It covers different stages of working with data, including importing, cleaning, transforming, analysing and visualising data using Excel.
-
-The project includes practical exercises in Power Query, Excel Functions and Formulas, Pivot Tables, Pivot Charts and an Excel Dashboard.
-
-The objective is to develop practical Excel skills and understand how to convert raw datasets into meaningful information for business analysis.
-
-## 🛠️ Tools & Skills
-
+## Skills & Tools
 - Microsoft Excel
 - Power Query
-- Data Import and Transformation
+- Data Cleaning and Transformation
 - Excel Functions and Formulas
+- Lookup Functions
 - Pivot Tables and Pivot Charts
-- Data Filtering and Sorting
+- Slicers and Filters
 - Conditional Formatting
-- Data Visualisation
+- Data Visualization
 - Dashboard Development
 
-## 📂 Project Contents
+## Repository Contents
 
-### 1. Introduction to Excel
-- Introduction to Excel and its basic functionalities.
-- Understanding worksheets, workbooks and datasets.
-- Working with employee-related data.
+### 01 – Introduction to Excel
+- Introduction to Excel and its interface
+- Working with HR datasets
+- Understanding rows, columns, and data structure
 
-### 2. Power Query – Data Import and Transformation
-- Fetching data from the internet.
-- Importing data from local desktop files.
-- Connecting to staff datasets.
-- Exploring data transformation and preparation using Power Query.
+### 02 – Power Query
+- Importing data from the internet
+- Importing data from local files
+- Exploring and transforming datasets
+- Practising data preparation using Power Query
 
-### 3. Essential Excel Functions & Formulas
+### 04 – Excel Functions & Formulas
+Practising Excel formulas and functions, including:
 
-Practised Excel functions and formulas using sample datasets.
+- SUMIFS and COUNTIFS
+- FILTER and wildcard criteria
+- MIN, MAX, and LARGE
+- SORT and TAKE
+- UNIQUE and COUNTA
+- VLOOKUP and INDEX + MATCH
+- XLOOKUP and IFERROR
+- Combining XLOOKUP with MAX
+- FILTER with MONTH
+- Conditional Formatting
 
-| Category | Functions & Topics |
-|---|---|
-| Conditional Aggregation | SUMIFS, COUNTIFS |
-| Dynamic Array Functions | FILTER, UNIQUE |
-| Sorting and Ranking | MIN, MAX, LARGE, SORT, TAKE |
-| Lookup Functions | VLOOKUP, INDEX + MATCH, XLOOKUP |
-| Error Handling | IFERROR |
-| Date-based Analysis | FILTER + MONTH |
-| Data Counting | COUNTA |
-| Advanced Formula Combinations | XLOOKUP + MAX, UNIQUE + SUMIFS + COUNTIFS |
-| Data Visualisation | Conditional Formatting |
-
-### 4. Pivot Tables & Pivot Charts – Practical Exercises
-
-Hands-on practice with Pivot Table features and data summarisation.
-
-Topics covered:
-
-- Pivoting Data
-- Changing Calculation Mode
-- Applying Filters
-- Report Filters and Slicers
-- Grouping and Bucketing
-- Trend Analysis using Pivot Charts
+### 06 – Pivot Tables & Charts
+- Creating and analysing Pivot Tables
+- Changing calculation settings
+- Applying filters and report filters
+- Using slicers
+- Grouping and bucketing data
+- Analysing trends using Pivot Charts
 - Value Field Settings
 - Conditional Formatting
-- Adding Columns and Refreshing Pivot Tables
-- Scatter Graphs
+- Adding columns and refreshing Pivot Tables
+- Creating charts, including scatter graphs
 
-### 5. Excel Portfolio Project – Interactive Dashboard
+### 07 – Excel Portfolio Project: HR Dashboard
+This is the main portfolio project, demonstrating the practical application of Excel skills to HR data analysis.
 
-Created a practical Excel dashboard to apply the concepts learned throughout the practice exercises.
+The dashboard project focuses on:
+- Analysing employee data
+- Exploring HR-related trends and patterns
+- Summarising key metrics
+- Creating visualizations
+- Building an interactive dashboard
 
-This project focuses on:
-- Organising and analysing data.
-- Presenting key information visually.
-- Using Excel charts and dashboard elements.
-- Making data easier to understand through visual reporting.
+## Dataset
+The project uses sample HR employee datasets containing fields such as employee ID, name, gender, department, salary, start date, employee type, FTE, and work location.
 
-## 📊 Key Learning Outcomes
+The datasets are used for practising data cleaning, transformation, analysis, and visualization.
 
-Through these exercises and projects, I gained hands-on experience in:
+## Project Workflow
+1. Explore the raw HR datasets.
+2. Import and transform data using Power Query.
+3. Clean and prepare the data.
+4. Apply Excel formulas to perform calculations and analysis.
+5. Use Pivot Tables to summarise information.
+6. Create charts and visualizations.
+7. Develop an HR dashboard to present insights.
 
-- Importing data from online and local sources.
-- Preparing and transforming data using Power Query.
-- Applying advanced Excel functions and formulas.
-- Performing data analysis using dynamic array functions.
-- Analysing and summarising datasets using Pivot Tables.
-- Creating Pivot Charts and exploring data trends.
-- Using slicers, filters and conditional formatting.
-- Developing a practical Excel dashboard.
+## How to Use
+1. Download or clone this repository.
+2. Open the required Excel workbook.
+3. Explore the worksheets and practical exercises.
+4. Use Microsoft Excel to review formulas, transformations, Pivot Tables, and dashboard elements.
 
-## ▶️ How to Use This Repository
+## Author
+Aspiring Data Analyst | Practising Excel, SQL, and Python
 
-1. Clone or download this repository.
-2. Extract the downloaded files.
-3. Open the Excel workbooks using Microsoft Excel.
-4. Start with the introductory exercises and datasets.
-5. Explore the Power Query, formula and Pivot Table practice workbooks.
-6. Open the final Excel portfolio project to explore the dashboard.
-
-## 👩‍💻 Author
-
-Aspiring Data Analyst
+This repository represents my hands-on learning journey and practical application of Excel for data analysis.
 
 **Skills:** Microsoft Excel | Power Query | SQL | Python | Power BI
 
